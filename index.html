@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Grid Interactive — Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Team Grid</h1>
+    <nav class="filters js-team-filters">
+      <a href="#" class="js-team-filter active-link" data-filter-link="all">All</a>
+      <a href="#" class="js-team-filter" data-filter-link="eng">Engineering</a>
+      <a href="#" class="js-team-filter" data-filter-link="design">Design</a>
+    </nav>
+    <div class="toolbar">
+      <a href="#" class="js-nav-link-open-all">Expand all</a>
+      <a href="#" class="js-nav-link-close-all _underline">Collapse all</a>
+      <div class="sort">
+        <button type="button" class="js-nav-link-sort">Sort: <span class="sort-label">Name</span> ▾</button>
+        <div class="sort-menu hidden-nav js-nav-select">
+          <a href="#" class="js-select-options" data-sort-link="data-name" label-sort="Name">Name</a>
+          <a href="#" class="js-select-options subjects-block__nav-link" data-sort-link="data-papers" label-sort="Papers">Papers</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="grid js-collaborators">
+    <article class="card js-collaborator" data-filter="eng" data-name="Alice" data-papers="12">
+      <div class="card__face">
+        <h3>Alice</h3><p>Engineering</p>
+      </div>
+      <button type="button" class="card__close js-collaborator-close" aria-label="Close">×</button>
+      <div class="card__detail"><p>Lead protocol engineer. 12 papers.</p></div>
+    </article>
+    <article class="card js-collaborator" data-filter="design" data-name="Bob" data-papers="3">
+      <div class="card__face">
+        <h3>Bob</h3><p>Design</p>
+      </div>
+      <button type="button" class="card__close js-collaborator-close" aria-label="Close">×</button>
+      <div class="card__detail"><p>Brand & product design.</p></div>
+    </article>
+    <article class="card js-collaborator" data-filter="eng" data-name="Carol" data-papers="8">
+      <div class="card__face">
+        <h3>Carol</h3><p>Engineering</p>
+      </div>
+      <button type="button" class="card__close js-collaborator-close" aria-label="Close">×</button>
+      <div class="card__detail"><p>Runtime & tooling.</p></div>
+    </article>
+    <article class="card js-collaborator" data-filter="design" data-name="Dan" data-papers="1">
+      <div class="card__face">
+        <h3>Dan</h3><p>Design</p>
+      </div>
+      <button type="button" class="card__close js-collaborator-close" aria-label="Close">×</button>
+      <div class="card__detail"><p>Motion & illustration.</p></div>
+    </article>
+  </div>
+
+  <script src="js/team-grid.js"></script>
+</body>
+</html>
